@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#dce8f8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="CloudWin 11">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <title>CloudWin 11</title>
+</head>
+<body>
+  <main id="desktop" class="desktop">
+    <div class="desktop-icons">
+      <button class="desktop-icon" data-open="files"><span>📁</span><small>مستكشف الملفات</small></button>
+      <button class="desktop-icon" data-open="browser"><span>🌐</span><small>المتصفح</small></button>
+      <button class="desktop-icon" data-open="store"><span>🛍️</span><small>التطبيقات</small></button>
+      <button class="desktop-icon" data-open="settings"><span>⚙️</span><small>الإعدادات</small></button>
+      <button class="desktop-icon" data-open="about"><span>🖥️</span><small>حول CloudWin</small></button>
+    </div>
+    <section id="window-area" aria-live="polite"></section>
+    <section id="start-menu" class="start-menu hidden">
+      <input id="app-search" placeholder="ابحث عن تطبيق أو إعداد..." autocomplete="off">
+      <h3>المثبتة</h3>
+      <div class="pinned">
+        <button data-open="browser">🌐<span>المتصفح</span></button>
+        <button data-open="files">📁<span>الملفات</span></button>
+        <button data-open="store">🛍️<span>التطبيقات</span></button>
+        <button data-open="settings">⚙️<span>الإعدادات</span></button>
+      </div>
+      <div class="start-footer"><span>👤 مستخدم CloudWin</span><button id="power-button">⏻</button></div>
+    </section>
+    <nav class="taskbar">
+      <button id="start-button" class="start-button" aria-label="ابدأ">⊞</button>
+      <button class="task-search" id="task-search">بحث</button>
+      <div class="task-spacer"></div>
+      <span id="clock">--:--</span>
+      <span class="tray">⌃　◖　◉</span>
+    </nav>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

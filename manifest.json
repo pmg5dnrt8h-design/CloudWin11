@@ -1,0 +1,10 @@
+{
+  "name": "CloudWin 11",
+  "short_name": "CloudWin",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#dce8f8",
+  "theme_color": "#dce8f8",
+  "description": "واجهة سطح مكتب مستوحاة من Windows 11 للآيفون",
+  "icons": []
+}

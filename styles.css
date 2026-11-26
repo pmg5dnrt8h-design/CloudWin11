@@ -1,0 +1,30 @@
+*{box-sizing:border-box} :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172033}
+body{margin:0;overflow:hidden;background:#dce8f8}
+.desktop{height:100dvh;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#e9f4ff 0,#b9d5f2 48%,#779ac7 100%)}
+.desktop:before{content:"";position:absolute;width:75vw;height:75vw;max-width:650px;max-height:650px;border-radius:50%;background:linear-gradient(135deg,#ffffff88,#6b9edc33);filter:blur(3px);top:12%;left:12%;pointer-events:none}
+.desktop-icons{position:absolute;top:14px;right:12px;display:grid;gap:10px;z-index:1}
+.desktop-icon{width:82px;border:0;background:transparent;color:#15243b;text-shadow:0 1px 2px #fff;text-align:center;padding:8px 4px;border-radius:8px}
+.desktop-icon:active,.desktop-icon:focus{background:#ffffff66;outline:1px solid #fff}
+.desktop-icon span{display:block;font-size:30px;margin-bottom:5px}.desktop-icon small{font-size:11px}
+.taskbar{position:absolute;bottom:0;left:0;right:0;height:58px;padding:7px 12px calc(7px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;background:#f3f7fbdc;backdrop-filter:blur(22px);border-top:1px solid #ffffffaa;z-index:20}
+.start-button{font-size:27px;color:#1675d1;border:0;background:transparent;border-radius:9px;width:42px;height:42px}
+.task-search{border:1px solid #d6deea;background:#fff;border-radius:18px;padding:8px 16px;color:#526078}
+.task-spacer{flex:1}#clock{font-size:13px;direction:ltr}.tray{font-size:13px;color:#35445b}
+.start-menu{position:absolute;z-index:15;bottom:68px;left:50%;transform:translateX(-50%);width:min(92vw,390px);padding:18px;border:1px solid #ffffffb8;border-radius:18px;background:#f5f8fceF;backdrop-filter:blur(25px);box-shadow:0 18px 55px #1d355544}
+.hidden{display:none!important}.start-menu input,.browser-input{width:100%;border:1px solid #d2dbe8;border-radius:9px;padding:12px;background:#fff;font:inherit}
+.start-menu h3{font-size:14px;margin:20px 4px 12px}.pinned{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pinned button{border:0;background:transparent;border-radius:10px;padding:12px 3px;font-size:23px}.pinned button:active{background:#dce9f8}
+.pinned span{display:block;font-size:11px;margin-top:7px}.start-footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #dce3ec;margin-top:16px;padding-top:12px;font-size:12px}
+.start-footer button{border:0;background:transparent;font-size:20px}
+.win{position:absolute;z-index:5;inset:5% 3% 76px;background:#f8fafdf5;border:1px solid #ffffff;border-radius:14px;box-shadow:0 16px 50px #172b4b44;overflow:hidden;display:flex;flex-direction:column;backdrop-filter:blur(18px)}
+.win-head{height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 13px;background:#edf3fa;border-bottom:1px solid #dce4ef;font-weight:600;font-size:14px}
+.win-head button{border:0;background:transparent;font-size:18px;padding:6px 10px;border-radius:7px}
+.win-body{padding:16px;overflow:auto;flex:1}.muted{color:#66748a;font-size:13px;line-height:1.7}
+.quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.tile{border:1px solid #e0e7f0;background:#fff;border-radius:12px;padding:14px;text-align:right;color:#172033}
+.tile b{display:block;margin-bottom:6px}.tile span{font-size:12px;color:#6c7890}
+.file-row{display:flex;align-items:center;gap:10px;padding:12px;border-bottom:1px solid #e8edf3}.file-row button{margin-right:auto;border:0;background:#edf3fa;padding:7px 10px;border-radius:8px}
+.browser-bar{display:flex;gap:7px;margin-bottom:12px}.browser-bar input{min-width:0;flex:1}.primary{background:#1769c2!important;color:white!important;border:0!important;border-radius:9px;padding:10px 14px}
+.notice{background:#fff8df;border:1px solid #f1df9e;padding:12px;border-radius:10px;font-size:12px;line-height:1.7;margin-top:12px}
+input,button{font:inherit}button{cursor:pointer}
+@media(min-width:700px){.win{inset:7% 15% 78px}.desktop-icons{left:14px;right:auto}.taskbar{justify-content:center}.task-spacer{flex:0}}
